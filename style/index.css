@@ -1,0 +1,417 @@
+/* body{
+    min-height: 100%;
+}
+
+#entete{
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    
+    
+}
+.logo{
+    width: 70%;
+    padding-left: 35px;
+    align-items: center;
+}
+.logo img{
+    padding-top: 9px;
+    width: 70px;
+    height: 40px;
+}
+
+.carte {
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+}
+
+.carte ul{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    padding-right: 15px;
+    
+}
+
+.carte ul a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: black;
+}
+
+.carte ul li :hover{
+    text-decoration: underline;
+    color: blue;
+} */
+
+
+:root {
+  --primary: #FF5A1F;
+  --primary-light: #FFE8DC;
+  --bg: #FAFAFA;
+  --card-bg: #FFFFFF;
+  --text-dark: #1A1A1A;
+  --text-muted: #8A8A8A;
+  --radius-lg: 20px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+/* ===== EN-TÊTE / NAVBAR ===== */
+#entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#entete .logo img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#entete .carte ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+#entete .carte a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+#entete .carte a:hover {
+  color: var(--primary);
+}
+
+/* ===== SECTION PRÉSENTATION (hero) ===== */
+.presentation {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  background-image: url('../images/hero.jpg'); /* fallback si le JS n'a pas encore chargé */
+  background-size: cover;
+  background-position: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* voile sombre pour que le texte reste lisible peu importe la photo */
+.presentation::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 0 1.2rem;
+}
+
+.hero-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  margin-bottom: 0.6rem;
+}
+
+.presentation h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.presentation p {
+  font-size: 0.85rem;
+  color: #f0f0f0;
+  max-width: 300px;
+  margin: 0 auto 0.8rem;
+}
+
+.info-resto {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+  font-size: 0.78rem;
+  color: #f0f0f0;
+}
+
+.info-resto i {
+  color: var(--primary);
+  margin-right: 0.25rem;
+}
+
+.btn-cta {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 12px rgba(255, 90, 31, 0.45);
+}
+
+/* Plus grand sur écrans larges */
+@media (min-width: 700px) {
+  .presentation {
+    height: 420px;
+  }
+
+  .presentation h1 {
+    font-size: 2rem;
+  }
+}
+/* ===== TITRES DE SECTION ===== */
+section h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 1.5rem 0 1rem 1.5rem;
+}
+
+/* ===== GRILLE DE PLATS ===== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+  padding: 0 1rem 1.5rem;
+}
+
+.plat-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+  min-width: 0;
+}
+
+.plat-card:active {
+  transform: scale(0.97);
+}
+
+.plat-card .img-wrapper {
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+}
+
+.plat-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.plat-card-body {
+  padding: 0.6rem;
+}
+
+.plat-card h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.plat-card p {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.3;
+}
+
+/* ===== FOOTER : prix au-dessus, bouton commander en dessous ===== */
+.plat-card-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.45rem;
+}
+
+.prix {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+/* ===== BOUTON "Commander" avec logo WhatsApp en PNG ===== */
+.btn-commander {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.45rem 0;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(255, 90, 31, 0.4);
+  transition: transform 0.15s ease;
+}
+
+.btn-commander:active {
+  transform: scale(0.96);
+}
+
+.icon-whatsapp {
+  font-size: 0.85rem;
+  color: white;
+  flex-shrink: 0;
+  line-height: 1;
+}
+/* ===== RESPONSIVE ===== */
+@media (min-width: 375px) {
+  .menu-grid {
+    gap: 1rem;
+  }
+
+  .plat-card .img-wrapper {
+    height: 110px;
+  }
+
+  .btn-commander {
+    font-size: 0.75rem;
+    padding: 0.5rem 0;
+  }
+
+    .icon-whatsapp {
+    font-size: 0.85rem;
+    color: white;
+    flex-shrink: 0;
+    line-height: 1;
+    }
+}
+
+.footer {
+  background: var(--text-dark);
+  color: white;
+  text-align: center;
+  padding: 2rem 1.5rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-top img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.footer-top p {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.footer-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 0.55rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  font-size: 0.75rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.footer-copyright {
+  font-size: 0.7rem;
+  color: #888;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+}
+
+@media (min-width: 700px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .menu-grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .icon-whatsapp {
+        font-size: 0.95rem;
+        flex-shrink: 0;
+        color: white; /* contrôlable facilement, contrairement au PNG */
+    }
+}
+

@@ -1,0 +1,161 @@
+{
+    "Restaurant": {
+        "nom": "Mon restaurant",
+        "logo": "../images/logo.jpg",
+        "wattsapp": 22606037373,
+        "horaires": "11h - 22h",
+        "adresse": "Ouagadougou, Garghin",
+        "image_hero":"../images/burger_classic.jpg"
+    },
+    "fast_food":[
+        {
+            "id_fast_food":1,
+            "nom": "Burger classic",
+            "description": "Salade tomate onion steak hasher",
+            "prix":2500,
+            "url": "../images/burger_classic.jpg"
+        },
+
+        {
+            "id_fast_food":2,
+            "nom": "Burger au poulet  ",
+            "description": "Salade tomate onion poulet pané",
+            "prix":3500,
+            "url": "../images/chicken-burgers.avif"
+        },
+
+        {
+            "id_fast_food":3,
+            "nom": "Panini ",
+            "description": "Viande hasher saucissos omellette",
+            "prix":1500,
+            "url": "../images/panini_1.jpg"
+        },
+
+        {
+            "id_fast_food":4,
+            "nom": "Panini de banbkok",
+            "description": "Salade tomate onion viande hasher fromage",
+            "prix":2000,
+            "url": "../images/Panini-Bangkok.jpg"
+        },
+
+        {
+            "id_fast_food":5,
+            "nom": "Plon de poulet pané",
+            "description": "Plon de poulet pané 6 morceaux",
+            "prix":3000,
+            "url": "../images/pilon_pane.jpg"
+        },
+
+        {
+            "id_fast_food":6,
+            "nom": "Filet de poulet pané ",
+            "description": "Filet de poulet pané 5 morceaux",
+            "prix":3500,
+            "url": "../images/tender_pane.jpeg"
+        },
+
+        {
+            "id_fast_food":7,
+            "nom": "Tacos",
+            "description": "Salade tomate  et sauce",
+            "prix":3500,
+            "url": "../images/tacos.webp"
+        },
+
+        {
+            "id_fast_food":8,
+            "nom": "Tortillas",
+            "description": "Salade tomate onion viande hasher",
+            "prix":2500,
+            "url": "../images/tortillas.webp"
+        },
+
+        {
+            "id_fast_food":9,
+            "nom": "Frite",
+            "description": "Frite faite maison",
+            "prix":1000,
+            "url": "../images/frite_maison.jpg"
+        }
+
+    ],
+
+    "plat_africain": [
+        {
+            "id_plat_africain":1,
+            "nom": "Attieke poulet",
+            "description": "Attieke au poulet et accompanement",
+            "prix":2000,
+            "url": "../images/attieke_poulet.jpg"
+        },
+
+        {
+            "id_plat_africain":2,
+            "nom": "Foutou sauce graine",
+            "description": "Foutou sauce graine avec deux boules",
+            "prix":1500,
+            "url": "../images/foutou_sauce_graine.jpg"
+        },
+
+        {
+            "id_plat_africain":3,
+            "nom": "Riz gras",
+            "description": "Riz  gras avec ses accompagnement",
+            "prix":1000,
+            "url": "../images/riz_gras.avif"
+        },
+
+        {
+            "id_plat_africain":4,
+            "nom": "Riz sauce arachide",
+            "description": "Riz sauce arachide avec ses accompagenement",
+            "prix":1000,
+            "url": "../images/riz_sauce_arachide.jpg"
+        },
+
+        {
+            "id_plat_africain":5,
+            "nom": "Sauce gombo",
+            "description": "Sauce gombo avec ses accompagnement ",
+            "prix":1000,
+            "url": "../images/sauce_gombo.jpg"
+        },
+
+        {
+            "id_plat_africain":6,
+            "nom": "Tchiepp ",
+            "description": "Tchiepp dieng avec ses accompagnement ",
+            "prix":1500,
+            "url": "../images/tchep.jpg"
+        }
+
+    ],
+
+    "salade":[
+        {
+            "id_salade":1,
+            "nom": "Salade nicoise ",
+            "description": "laitue tomate onion ",
+            "prix":1000,
+            "url": "../images/salade_nicoise.jpg"
+        },
+
+        {
+            "id_salade":2,
+            "nom": "Salade a l'avocat",
+            "description": "Salade tomate onion Avocat",
+            "prix":1500,
+            "url": "../images/salade_avocat.jpg"
+        },
+
+        {
+            "id_salade":3,
+            "nom": "Salade saisonnière",
+            "description": "Salade tomate onion huile d'olive",
+            "prix":1000,
+            "url": "../images/salade_saisonniere.jpg"
+        }
+    ]
+}
